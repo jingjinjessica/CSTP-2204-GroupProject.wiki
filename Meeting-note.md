@@ -1,7 +1,7 @@
-# Ideation: 
+## Ideation: 
 * Animal Care App
 a website where people can post pet adoption and also set up playdates with other people
 
-# Feature:
+## Feature:
 * Pet sitter
 
