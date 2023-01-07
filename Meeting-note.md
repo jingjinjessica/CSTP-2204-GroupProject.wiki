@@ -1,6 +1,4 @@
-|Date|Meeting|
-|--|--|
-|Jan/07/2023|
+# First meeting / Jan/07/2023
 ## Ideation: 
 * Animal Care App
 a website where people can post pet adoption and also set up playdates with other people
