@@ -5,5 +5,6 @@ a website where people can post pet adoption and also set up playdates with othe
 ## Feature:
 * Pet sitter
 * Pet adopt
-  ** Pet information 
+  * pet information (photo, years, etc)
+
 
