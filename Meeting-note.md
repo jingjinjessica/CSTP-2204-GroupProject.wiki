@@ -1,4 +1,4 @@
-|Date||
+|Date|Meeting|
 |--|--|
 ## Ideation: 
 * Animal Care App
