@@ -32,6 +32,23 @@
   - Release and assign tasks (Lo-fi Wireframing)
 
 
+# 2nd Meeting 
+- Date:
+ - Location: VCC Downtown 
+
+## Attendants:
+- Jing Jin
+- Gina Sun
+- Nicole
+- Yifei Chen
+
+## Topic: 
+###
+###
+## Next Task: 
+
+
+
 
 
 
