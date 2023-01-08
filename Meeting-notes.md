@@ -1,8 +1,8 @@
 # 1st Meeting: 
- - Date: 01-07-2023
- - Location: VCC Downtown 
+ >- Date: 01-07-2023
+ >- Location: VCC Downtown 
 
-## Attendants:
+>## Attendants:
 - Jing Jin
 - Gina Sun
 - Nicole
