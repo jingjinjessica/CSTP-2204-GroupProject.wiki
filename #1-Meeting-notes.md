@@ -7,7 +7,7 @@ Date: 01-07-2023
 
 ## Idea decisive: 
 * Pet App
-- the website where users can seek and post their pet adoption and provide or seek a pet sitter when needed.
+  - the website where users can seek and post their pet adoption and provide or seek a pet sitter when needed.
 
 ## Feature:
 * Pet sitter
