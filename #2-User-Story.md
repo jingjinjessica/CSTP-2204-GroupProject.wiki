@@ -1,3 +1,3 @@
-## First story
+## First story : Pet sitter
 
-## Second story
+## Second story : Pet adoption
