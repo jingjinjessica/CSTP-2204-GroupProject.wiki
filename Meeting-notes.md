@@ -1,8 +1,8 @@
 # 1st Meeting: 
- >- Date: 01-07-2023
- >- Location: VCC Downtown 
+ - Date: 01-07-2023
+ - Location: VCC Downtown 
 
->## Attendants:
+## Attendants:
 - Jing Jin
 - Gina Sun
 - Nicole
@@ -15,8 +15,10 @@
 
 ### Feature:
 * Pet sitter
-  - POST pet-sitter    －Post information about pet-sitting services (work experience)
-  - GET                - Users can see other people posting about pet sitters on the site and can then choose the ones they can trust based on their needs.
+  - POST pet-sitter
+    + Post information about pet-sitting services (work experience)
+  - GET                
+    + Users can see other people posting about pet sitters on the site and can then choose the ones they can trust based on their needs.
 　　
 * Pet adoption
   - pet information (photo, ages, species,　colors, etc.)
