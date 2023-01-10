@@ -1,5 +1,5 @@
 ## First story : Pet adoption
-Hi everyone, I would like to ask for some advice on pet ownership. We are first-time pet owners and have a 5-year-old who is just learning to walk. I don't know whether to get a dog or a cat, but my husband loves cats and has grown up with them throughout his life, so he would like to have a cat as his first pet. I'm not sure if I should get an adult cat or a kitten, and I don't understand how I'm going to take care of them and their habits.<br>
+Hi everyone, I would like to get some advice on getting a pet. We are first-time pet owners and have a 5-year-old who is just learning to walk. I don't know where to adopt a dog or cat, but my husband loves cats and has grown up with them all his life, so he would like to have a cat as his first pet in our family. Therefore, we are looking for a relatively gentle cat, aged 2-3 years old, and we have no breed requirements.<br>
 <br>
 By Dana
 
