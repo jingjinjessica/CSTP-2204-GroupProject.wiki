@@ -21,7 +21,7 @@
     + Users can see other people posting about pet sitters on the site and can then choose the ones they can trust based on their needs.
 　　
 * Pet adoption
-  - pet information (photo, ages, species,　colors, etc.)
+  - pet information (photo, ages, species, colors, etc.)
   - pet care resource information (teach how to care for the pet, etc.)
 * Chat message
   - Live Chat (You can use the live online chat feature to communicate with the owner of your favorite pet.)
