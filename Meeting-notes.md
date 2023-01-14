@@ -28,7 +28,7 @@
 
 ## Next Task:
 
-* Due on 01-15-2023
+* Due on 01-15-2023(Microsoft Team )
   - User story (storyboard, persona, journey map)
   - Breakdown story to task
   - Release and assign tasks (Lo-fi Wireframing)
