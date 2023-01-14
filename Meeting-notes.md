@@ -1,3 +1,6 @@
+# Project Name: 
+Companion Finder
+
 # 1st Meeting: 
  - Date: 01-07-2023
  - Location: VCC Downtown 
