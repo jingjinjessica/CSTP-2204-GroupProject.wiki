@@ -1,7 +1,7 @@
 # Project Name: 
 Companion Finder
 
-# 1st Meeting: 
+# #1 Meeting: 
  - Date: 01-07-2023
  - Location: VCC Downtown 
 
@@ -37,7 +37,7 @@ Companion Finder
   - Release and assign tasks (Lo-fi Wireframing)
 
 
-# 2nd Meeting 
+# #2 Meeting 
 - Date:
  - Location: VCC Downtown 
 
