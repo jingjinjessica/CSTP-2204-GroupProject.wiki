@@ -1,19 +1,20 @@
-
 # Epic:
 
 
 ## 1. Pet Owner
 
-* Live Chat
+* 1.1 Register account & Edit Profile:
 
+* 1.2 Create Pet Post:
 
-* Find the sitter
+* 1.3 Live Chat:
 
-* Review to pet sitter
+* 1.4 Review to Pet Sitter:
 
 ## 2. Pet sitter
 
-### 
+* 2.1 Register account & Edit Profile:
 
+* 2.2 Job Posting:
+ 
 
-I recently had to go out of town on a business trip, and I had no one to take care of my cats. My friend introduced me to a pet sitter website so that I register and find a suitable sitter to take care of my pets. The webpage requires some personal and pet information. This website provides each user's review of the sitter, the sitter's experience and other information, especially the live chat function which makes it easy for me to communicate with the sitter.
