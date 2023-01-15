@@ -38,7 +38,7 @@ Companion Finder
 
 
 # #2 Meeting 
-- Date:
+- Date: 01-14-2023
  - Location: VCC Downtown 
 
 ## Attendants:
@@ -47,10 +47,15 @@ Companion Finder
 - Nicole
 - Yifei Chen
 
-## Topic: 
+## Topic: finalize website idea, features, and giving task
 ###
 ###
 ## Next Task: 
+
+* Due on 01-20-2023
+- Finishing User story
+- Finalizing Hifi wireframe
+- 
 
 
 
