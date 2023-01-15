@@ -53,9 +53,9 @@ Companion Finder
 ## Next Task: 
 
 * Due on 01-20-2023
-- Finishing User story
-- Finalizing Hifi wireframe
-- 
+   - Finishing User story
+   - Finalizing Hifi wireframe
+   - 
 
 
 
