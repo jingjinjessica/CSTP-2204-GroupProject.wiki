@@ -3,5 +3,5 @@
 
   * Home Page <br>
 
-    ![Home-Page](https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Home%20Page.png)
-    img[alt=Home-Page] { width: 300px; }
+    ![Home-Page](https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Home%20Page.png =x250)
+
