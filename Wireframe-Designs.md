@@ -13,6 +13,13 @@
   * List of Jobs / Pet Sitter Page <br>
     <img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/List%20of%20Jobs%26Pet%20Sitter.png" width="500px">
 
+  * User / Pet Sitter Information Page <br>
+    <img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/User%26Pet%20Sitter%20Information%20Page.png" width="500px">
+
+  * Live Chat Page <br>
+    <img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Live%20Chat%20Page.png" width="500px">
+
+
 
 
 
