@@ -11,7 +11,7 @@
     <img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/User%26Pet%20Sitter%20Profile%20page.png" width="450px">
   
   * List of Jobs / Pet Sitter Page <br>
-    <img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/List%20of%20Jobs%26Pet%20Sitter.png" width="450px">
+    <img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/List%20of%20Jobs%26Pet%20Sitter.png" width="500px">
 
 
 
