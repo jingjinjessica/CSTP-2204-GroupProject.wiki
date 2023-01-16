@@ -3,5 +3,5 @@
 
   * Home Page <br>
 
-    ![Home-Page|500](https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Home%20Page.png)
+    ![Home-Page|500px](https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Home%20Page.png)
 
