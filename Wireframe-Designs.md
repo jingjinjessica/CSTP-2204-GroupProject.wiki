@@ -3,4 +3,4 @@
 
   * Home Page <br>
 
-![Home Page](https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Home%20Page.png)
+    ![Home Page](https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/main/Wireframe/Home%20Page.png)
