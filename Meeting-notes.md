@@ -47,7 +47,8 @@ Companion Finder
 - Nicole
 - Yifei Chen
 
-## Topic: finalize website idea, features, and giving task
+## Topic: 
+  finalize website idea, features, and giving task
 ###
 ###
 ## Next Task: 
