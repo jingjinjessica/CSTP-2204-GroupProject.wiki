@@ -1,5 +1,5 @@
 # Project Name: 
-Companion Finder
+### Companion Finder
 
 # #1 Meeting: 
  - Date: 01-07-2023
