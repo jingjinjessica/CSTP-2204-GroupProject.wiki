@@ -1,5 +1,5 @@
 # Epic:
-
+A website that allows the pet owner to find a pet sitter 
 
 ## 1. Pet Owner
 
