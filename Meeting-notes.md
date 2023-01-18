@@ -50,14 +50,14 @@ Companion Finder
 ## Topic: 
 ### Finalize website idea:
 * We separated the user story tasks to everyone.
-  * We decided to do pet sitter website:
-    - We finalized how the main feature is going to work.
-      - Website is separated to two part: pet owner and pet sitter
-        1. Both of them can create and edit their own profiles 
-        2. Post their requests
-        3. Do live chat together
-      - Pet owner can give review to pet sitters
-      - 
+* We decided to do pet sitter website:
+  - We finalized how the main feature is going to work.
+    - Website is separated to two part: pet owner and pet sitter
+       1. Both of them can create and edit their own profiles 
+       2. Post their requests
+       3. Do live chat together
+    - Pet owner can give review to pet sitters
+    - 
 who can post jobs, create profiles
 
 ###
