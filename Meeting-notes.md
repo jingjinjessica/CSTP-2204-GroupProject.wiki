@@ -16,7 +16,7 @@ Companion Finder
 * Pet App
   - Users can seek and post their pet adoption information on this site and offer or seek pet-sitting services when needed.
 
-### Feature:
+### Features:
 * Pet sitter
   - POST pet-sitter
     + Post information about pet-sitting services (work experience)
@@ -34,7 +34,7 @@ Companion Finder
 * Due on 01-15-2023(Microsoft Team )
   - User story (storyboard, persona, journey map)
   - Breakdown story to task
-  - Release and assign tasks (Lo-fi Wireframing)
+  - Release and assign tasks (Wireframe)
 
 
 # #2 Meeting 
@@ -66,6 +66,9 @@ Companion Finder
 * Due on 01-20-2023
    - Finishing User story
    - Finalizing wireframe
+   - Decide the technology and tools
+   - Design data structure
+   
 
 
 
