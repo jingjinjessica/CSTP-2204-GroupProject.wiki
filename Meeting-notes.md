@@ -48,7 +48,15 @@ Companion Finder
 - Yifei Chen
 
 ## Topic: 
-* Finalize website idea, features, and giving task
+* Finalize website idea:
+  * We decided to do pet sitter website:
+    - We separated the user story tasks to everyone.
+    - We finalized how the main feature is going to work.
+      - Website is separated to two part: pet owner and pet sitter both of them can create and edit their own profiles, post their requests and do live chat together.
+      - Pet owner can give review to pet sitters
+      - 
+who can post jobs, create profiles
+
 ###
 ## Next Task: 
 
