@@ -48,9 +48,9 @@ Companion Finder
 - Yifei Chen
 
 ## Topic: 
-### Started to design Hifi wireframe.
-### Separated the user story tasks to everyone.
-### Finalize website idea:
+* Started to design Hifi wireframe.
+* Separated the user story tasks to everyone.
+* Finalize website idea:
   * Decided to do pet sitter website and finalized its main featrues
     - Website is going to be separated into two part: pet owner and pet sitter
        1. Both of them can create and edit their own profiles 
