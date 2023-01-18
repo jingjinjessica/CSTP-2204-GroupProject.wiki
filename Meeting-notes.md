@@ -65,7 +65,7 @@ Companion Finder
 
 * Due on 01-20-2023
    - Finishing User story
-   - Finalizing Hifi wireframe
+   - Finalizing wireframe
 
 
 
