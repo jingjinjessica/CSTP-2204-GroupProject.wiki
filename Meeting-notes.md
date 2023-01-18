@@ -48,15 +48,18 @@ Companion Finder
 - Yifei Chen
 
 ## Topic: 
-* Started to design Hifi wireframe.
-* Separated the user story tasks to everyone.
-* Finalize website idea:
-  * Decided to do pet sitter website and finalized its main featrues
-    - Website is going to be separated into two part: pet owner and pet sitter
-       1. Both of them can create and edit their own profiles 
-       2. Post their requests
-       3. Do live chat together
-    - Pet owner can give review to pet sitters
+### Wireframe and User Story:
+* Started to design wireframe
+  - Website Name: Companion Finder
+  - The color theme and layout
+* Separated the user story tasks to everyone
+
+### Features:
+* Website is going to be separated into two part: pet owner and pet sitter
+  - Both of them can create and edit their own profiles 
+  - Post their requests
+  - Do live chat together
+* Pet owner can give review to pet sitters
 
 ## Next Task: 
 
