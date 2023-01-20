@@ -20,7 +20,7 @@ A website that allows the pet owner to find a trustworthy pet sitter.
 ## 2. Pet Sitter
 
 * 2.1 Register account & Edit Profile:
-　－Luca is an amateur pet sitter who wants to get more clients. But he didn't have any other way to get this information resources, he came across our website when he was looking for a solution to his problem on the Internet. Luca wanted to be able to create his own account on the site, to be able to show his previous work experience to his clients, and to be able to edit, update, upload, and delete his own profiles.
+　- Luca is an amateur pet sitter who wants to get more clients. But he didn't have any other way to get this information resources, he came across our website when he was looking for a solution to his problem on the Internet. Luca wanted to be able to create his own account on the site, to be able to show his previous work experience to his clients, and to be able to edit, update, upload, and delete his own profiles.
 
 
 * 2.2 Job Posting:
