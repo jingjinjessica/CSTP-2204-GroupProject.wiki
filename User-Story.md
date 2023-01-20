@@ -1,5 +1,5 @@
 # Epic:
-A website that allows the pet owner to find a pet sitter thats trustworthy.
+A website that allows the pet owner to find a trustworthy pet sitter.
 
 ## 1. Pet Owner
 
@@ -9,7 +9,7 @@ A website that allows the pet owner to find a pet sitter thats trustworthy.
 
 * **1.2 Create New Pet Post** - Yifei
 
-  -  
+  -  I click the "New Post" button to input the time I need the pet sitter service and attach my dog Lucy's information. I also can input some specific requirements for the pet sitter.
 
 
 * 1.3 Live Chat:
