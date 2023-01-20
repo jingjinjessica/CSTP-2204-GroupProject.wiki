@@ -15,7 +15,7 @@ A website that allows the pet owner to find a trustworthy pet sitter.
 * 1.3 Live Chat:
 
 * 1.4 Review to Pet Sitter:
-
+  - When I enter the pet sitter profile, I can check the rating and comment, I also can get the experience information of them.
 ## 2. Pet Sitter
 
 * 2.1 Register account & Edit Profile:
