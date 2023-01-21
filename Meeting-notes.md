@@ -68,7 +68,8 @@
    - Finalizing wireframe
    - Decide the technology and tools
    - Design data structure
-   
+
+
 
 
 
