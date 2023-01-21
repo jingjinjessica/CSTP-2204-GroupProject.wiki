@@ -12,7 +12,7 @@ Welcome to the CSTP-2204-GroupProject wiki!
 * Nodejs
 * MongoDB
 * Mongoose
-* Javascript
+* JavaScript
 * EJS
 * CSS
 * Bootstrap
