@@ -22,8 +22,7 @@ A website that allows the pet owner to find a trustworthy pet sitter.
 * **2.1 Register account & Edit Profile** - Jing:
   - Luca is an amateur pet sitter. When he wants to present his extensive work experience to his clients he always needs to send them a lot of pictures or documents. He was frustrated that there was no professional website where he could store and manage his profiles, and he wanted to create his own account on the website to show his clients his previous work experience in a clear way, as well as edit, update, upload and delete his profiles online.
 
-
-
 * **2.2 Job Posting** - Jing:
+  -  Amy runs a shop that offers pet boarding services. But because of her location, she doesn't have many customers coming into her store. Amy is now looking for ways to get more customers. She would like to have a website where she can advertise her pet boarding services (just as companies post job revelations).
  
 
