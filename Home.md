@@ -6,7 +6,7 @@ Welcome to the CSTP-2204-GroupProject wiki!
 * Tze-Ching
 * Yifei
 
-### Tech Stack
+### Tech Stack:
 
 * socket.io (library)
 * Nodejs
