@@ -15,7 +15,7 @@ A website that allows the pet owner to find a trustworthy pet sitter.
 * **1.3 Live Chat** - Nicole:
   -  As a pet owner who owns 2 huskies, I want to browse and do a live chat with the pet sitter to make an appointment so we can meet each other. This is also to see if they are trustworthy and is able to handle my pets. 
 
-* **1.4 Review to Pet Sitter**:
+* **1.4 Review to Pet Sitter** - Tze-Ching:
   - I am reading profiles of different pet sitters and it shows ratings and experience information for each pet sitter, which makes it easy for me to find the right pet sitter for my pet.
 ## 2. Pet Sitter
 
