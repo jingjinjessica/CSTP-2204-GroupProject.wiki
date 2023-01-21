@@ -8,7 +8,7 @@ Welcome to the CSTP-2204-GroupProject wiki!
 
 ### Tech Stack:
 
-* socket.io (library)
+* Socket.io (library)
 * Nodejs
 * MongoDB
 * Mongoose
