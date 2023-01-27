@@ -88,8 +88,8 @@
 - Yifei Chen
 
 ## Topic:
-###Finishing dependency graph
-###Hifi design changes:
+### Finishing dependency graph
+### Hi-fi design changes:
 * Made some changes in the design to avoid confusion on the workflow
 
 ## Project Plan
