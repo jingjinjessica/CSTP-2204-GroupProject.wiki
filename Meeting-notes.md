@@ -92,6 +92,7 @@
 ### Hi-fi design changes:
 * Made some changes in the design to avoid confusion on the workflow
 ### Discussed each task progress
+* Need to make some changes due to design change
 
 ## Project Plan
 | Task Name | Description | Due Date |Owner|
