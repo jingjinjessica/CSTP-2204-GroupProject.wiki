@@ -17,6 +17,6 @@ Welcome to the CSTP-2204-GroupProject wiki!
 * CSS
 * Bootstrap
 
-### Project Plan
+### Project Plan:
 https://docs.google.com/spreadsheets/d/1KfpBUJd1ujK381p24Wa6D-Pt7A9cG-kmXk-5VAaj8W4/edit#gid=0
 
