@@ -1,1 +1,1 @@
-<img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/d58c40ce3776bdaf3315fac302e39d075570613b/Wireframe/dependecy-Graph-2204/project-dependency-graph.JPG" width="800px">
+<img src="https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/d1f9c6711f1151130ed3ea20fc408013eb77268c/Wireframe/dependecy-Graph-2204/DataFlow-Diagram.JPG" width="800px">
