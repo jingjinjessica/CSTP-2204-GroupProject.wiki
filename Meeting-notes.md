@@ -7,7 +7,7 @@
 
 ## Attendants:
 - Jing Jin
-- Gina Sun
+- Tze-Ching Sun
 - Nicole
 - Yifei Chen
 
@@ -43,7 +43,7 @@
 
 ## Attendants:
 - Jing Jin
-- Gina Sun
+- Tze-Ching Sun
 - Nicole
 - Yifei Chen
 
@@ -74,7 +74,7 @@
 |--|--|--|--|
 | DB Schema | Creating database schema|2023-01-27|Yifei, Jessica|
 | Login/Register Backend | Login and register function|2023-01-27|Yifei, Jessica|
-| Login/Register Frontend | Design login and register page |2023-01-27|Gina|
+| Login/Register Frontend | Design login and register page |2023-01-27|Tze-Ching|
 | Create pet sitter/owner profile | Design pet sitter/owner profile creation page |2023-01-28|Nicole|
 
 # #3 Meeting
@@ -83,7 +83,7 @@
 
 ## Attendants:
 - Jing Jin
-- Gina Sun
+- Tze-Ching Sun
 - Nicole
 - Yifei Chen
 
@@ -98,7 +98,29 @@
 | Task Name | Description | Due Date |Owner|
 |--|--|--|--|
 
+# #4 Meeting
+- Date: 02-15-2023
+ - Location: Remote
 
+## Attendants:
+- Jing Jin
+- Tze-Ching Sun
+- Nicole
+- Yifei Chen
 
+## Topic:
+### Discussed graph and power point
+### Talked about project progress
+* Bugs need to be fix
+  - Fetching data from two data tables
+  - The location select option can not find the value (front-end)
+  - Live chat can not output result (front-end)
 
+## Project Plan
+| Task Name | Description | Due Date |Owner|
+|--|--|--|--|
+|Dashboard UI|Add load more button to display more posts|2023-02-22|Tze-Ching|
+|Live Chat|Fix front-end issues|2023-02-26|Nicole|
+|List back-end|filter function|2023-03-06|Jin Jing|
+|Live chat back-end|connect with database and create data model|2023-02-28|Yifei Chen|
 
