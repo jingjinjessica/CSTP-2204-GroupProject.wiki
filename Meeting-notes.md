@@ -124,3 +124,58 @@
 |List back-end|filter function|2023-03-06|Jing Jin|
 |Live chat back-end|connect with database and create data model|2023-02-28|Yifei Chen|
 
+
+# #3 Meeting
+- Date: 01-26-2023
+ - Location: Remote
+
+## Attendants:
+- Jing Jin
+- Tze-Ching Sun
+- Nicole
+- Yifei Chen
+
+## Topic:
+### Finishing dependency graph
+### Hi-fi design changes:
+* Made some changes in the design to avoid confusion on the workflow
+### Discussed each task progress
+* Need to make some changes due to design change
+
+## Project Plan
+| Task Name | Description | Due Date |Owner|
+|--|--|--|--|
+
+# #4 Meeting
+- Date: 02-18-2023
+ - Location: Remote
+
+## Attendants:
+- Jing Jin
+- Tze-Ching Sun
+- Nicole
+- Yifei Chen
+
+## Topic:
+### Current feature improvement
+* Location select option
+  - Remove one of select option in post pages.
+* Adding availability calendar in pet sitter post page.
+* Adding login with third-party authentication.
+* Input validation in register and profile pages.
+* Live chat can attach files, images and videos.
+* Pet sitter can put more images in the profile page.
+* Pet owner can add more pets in profile page.
+
+### New ideation
+* Add friends
+* Review and rating
+* Community page (share their pet images) 
+
+## Project Plan
+| Task Name | Description | Due Date |Owner|
+|--|--|--|--|
+|Dashboard UI|Add load more button to display more posts|2023-02-28|Tze-Ching|
+|Live Chat|Fix front-end issues|2023-02-26|Nicole|
+|List back-end|filter function|2023-03-06|Jing Jin|
+|Live chat back-end|connect with database and create data model|2023-02-28|Yifei Chen|
