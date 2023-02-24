@@ -178,4 +178,4 @@
 |Dashboard UI|Add load more button to display more posts|2023-02-28|Tze-Ching|
 |Profile, live-chat|Fix front-end issues|2023-02-26|Nicole|
 |List back-end|filter function|2023-03-06|Jing Jin|
-|Live chat back-end|connect with database and create data model|2023-02-28|Yifei Chen|
+|Live chat back-end|connect with database and create data model|2023-03-06|Yifei Chen|
