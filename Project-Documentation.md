@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/16_Mp0hACoFdWdZPCcudg8R7NozUNoI-Gxycq5cJFfGk/edit
+https://github.com/jingjinjessica/CSTP-2204-GroupProject/blob/development/Project%20Documentation/Product%20Documentation.pdf
